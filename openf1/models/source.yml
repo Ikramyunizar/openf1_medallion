@@ -1,0 +1,20 @@
+version: 2
+sources:
+  - name: pg
+    database: openf1_fg    # the Trino catalog name
+    schema: openf1
+    tables:
+      - name : drivers
+      - name : laps
+      - name : weather
+      - name : pits
+      - name : sessions 
+      - name : session_result
+      - name : intervals
+      - name : race
+      - name : meetings
+      - name : stints
+      - name : race_control
+      - name : overtakes
+      - name : starting_grid
+      - name : positions
